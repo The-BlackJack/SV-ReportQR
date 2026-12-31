@@ -6,7 +6,7 @@ Copyright (c) 2026 Alexandre Bhar. Alle Rechte vorbehalten.
 
 Rechteinhaber:
 Alexandre Bhar
-E-Mail: Alexandrebhar@gmail.com
+E-Mail: info@sv-reportassist.de
 
 Stand: Oktober 2026, Version 1.0
 
@@ -136,4 +136,4 @@ an diesen Anbieter übertragen. Die Inhalte der Excel-Tabelle werden nicht über
 
 
 Anfragen zu Lizenzen:
-Alexandre Bhar, Alexandrebhar@gmail.com
+Alexandre Bhar, info@sv-reportassist.de
